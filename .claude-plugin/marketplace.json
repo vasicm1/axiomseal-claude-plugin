@@ -1,0 +1,16 @@
+{
+  "name": "axiomseal-claude-plugin",
+  "description": "AxiomSeal — verified AI memory for Claude Code: validated, ethically scored, sealed in a SHA-512 integrity chain.",
+  "owner": {
+    "name": "Martin Vasic (AxiomSeal)",
+    "email": "info@ai-developer.ch",
+    "url": "https://axiomseal.com"
+  },
+  "plugins": [
+    {
+      "name": "axiomseal",
+      "source": "./",
+      "description": "Verified AI memory with cryptographic integrity — 15 validation tests, ethics scoring, SHA-512 hash chain, bi-temporal queries. EU/Swiss hosted, GDPR-compliant."
+    }
+  ]
+}

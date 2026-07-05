@@ -1,0 +1,14 @@
+{
+  "name": "axiomseal",
+  "description": "Verified AI memory with cryptographic integrity — 15 validation tests, ethics scoring, SHA-512 hash chain, bi-temporal queries. EU/Swiss hosted, GDPR-compliant.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Martin Vasic (AxiomSeal)",
+    "email": "info@ai-developer.ch",
+    "url": "https://axiomseal.com"
+  },
+  "homepage": "https://axiomseal.com",
+  "repository": "https://github.com/vasicm1/axiomseal-claude-plugin",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "knowledge-base", "integrity", "audit", "gdpr"]
+}

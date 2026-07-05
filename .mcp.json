@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "axiomseal": {
+      "type": "http",
+      "url": "https://mcp.axiomseal.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${AXIOMSEAL_API_KEY}"
+      }
+    }
+  }
+}
